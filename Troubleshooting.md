@@ -63,7 +63,7 @@ Check `wsb\script-mappings.txt`:
 
 - Check file has `.txt` extension
 - Verify file is in `wsb\` directory
-- Check `wsb\package-lists.ini` - should be `ListName=1` not `0`
+- Check `wsb\sandboxtest-config.ini` under `[Lists]` section - should be `ListName=1` not `0`
 - Restart SandboxStart
 
 ### AutoInstall Not Working

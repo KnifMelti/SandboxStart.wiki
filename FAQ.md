@@ -68,7 +68,7 @@ In the `wsb\` folder as `.txt` files with WinGet package IDs (one per line).
 
 ### Can I delete Std-* lists?
 
-Yes, select and press Delete. They won't re-download unless you restore them in `package-lists.ini`.
+Yes, select and press Delete. They won't re-download unless you restore them in `sandboxtest-config.ini`.
 
 ### What's the difference between Std-* and custom lists?
 
@@ -109,9 +109,23 @@ The GUI doesn't support command-line parameters. It's designed for interactive u
 ### Where are settings saved?
 
 - Start Menu shortcut tracks script location
-- Package list config: `wsb\package-lists.ini`
+- Package list config: `wsb\sandboxtest-config.ini`
 - UI theme preference: `HKEY_CURRENT_USER\Software\SandboxStart`
 - No other settings are persistent
+
+### Can I customize file extension mappings?
+
+Yes, edit `wsb\sandboxtest-config.ini` under the `[Extensions]` section:
+
+```ini
+[Extensions]
+py=Std-Python
+ahk=Std-AHK
+au3=Std-AU3
+lua=MyLuaList  # Add custom mappings
+```
+
+When you select a file with a matching extension, the corresponding package list auto-selects.
 
 ### How do I uninstall?
 
