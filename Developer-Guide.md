@@ -641,7 +641,7 @@ Clear-GitHubCache
 
 ## Contributing Guidelines
 
-We welcome contributions! Please follow these guidelines.
+We (maybe) welcome contributions! Please follow these guidelines.
 
 ### Before You Start
 
