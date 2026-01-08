@@ -1,6 +1,6 @@
 # SandboxStart Wiki
 
-Welcome to the SandboxStart documentation.
+Welcome to the SandboxStart documentation (work in progress: **WIP** - content will be reviewed and corrected).
 
 ## Quick Links
 
