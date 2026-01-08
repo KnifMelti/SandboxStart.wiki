@@ -57,7 +57,7 @@ Check the [Releases](https://github.com/KnifMelti/SandboxStart/releases) page fo
 
 ## Contributing
 
-We welcome contributions! See the [Developer Guide](Developer-Guide) for information on how to contribute to SandboxStart.
+We (maybe) welcome contributions! See the [Developer Guide](Developer-Guide) for information on how to contribute to SandboxStart.
 
 ## About This Documentation
 
