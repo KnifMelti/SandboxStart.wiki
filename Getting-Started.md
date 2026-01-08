@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Requirements
 
 - Windows 10/11 Pro, Enterprise, or Education

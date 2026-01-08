@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## General
 
 ### What is Windows Sandbox?

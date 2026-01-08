@@ -1,5 +1,3 @@
-# User Guide
-
 ## The Dialog
 
 When you run SandboxStart, a configuration dialog appears with these sections:

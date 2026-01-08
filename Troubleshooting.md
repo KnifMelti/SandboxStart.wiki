@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Windows Sandbox Issues
 
 ### "Windows Sandbox is not available"
