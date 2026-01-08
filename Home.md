@@ -2,7 +2,7 @@
 
 Welcome to the SandboxStart documentation! This wiki provides comprehensive information about installing, configuring, and using SandboxStart.
 
-## 📖 Quick Navigation
+## Quick Navigation
 
 ### Getting Started
 - [Getting Started](Getting-Started) - Installation, requirements, and first steps
@@ -23,7 +23,7 @@ Welcome to the SandboxStart documentation! This wiki provides comprehensive info
 - [Troubleshooting](Troubleshooting) - Common issues and solutions
 - [GitHub Issues](https://github.com/KnifMelti/SandboxStart/issues) - Report bugs or request features
 
-## 🚀 What is SandboxStart?
+## What is SandboxStart?
 
 SandboxStart is a Windows Sandbox testing tool that makes it easy to test applications, scripts, and installers in an isolated environment before installing them on your main system.
 
@@ -33,7 +33,7 @@ SandboxStart is a Windows Sandbox testing tool that makes it easy to test applic
 - **Flexibility** - Customizable scripts and package lists
 - **Convenience** - Easy-to-use GUI with intelligent defaults
 
-## 🎯 Popular Topics
+## Popular Topics
 
 ### Common Tasks
 - [How to test an installer](User-Guide#example-1-test-an-installer)
@@ -48,15 +48,15 @@ SandboxStart is a Windows Sandbox testing tool that makes it easy to test applic
 - [Custom override system](Script-Mapping-System#custom-override-for-default-scripts)
 - [Submodule management](Developer-Guide#git-submodule-management)
 
-## 🆕 Recent Updates
+## Recent Updates
 
 Check the [Releases](https://github.com/KnifMelti/SandboxStart/releases) page for the latest updates and features.
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! See the [Developer Guide](Developer-Guide) for information on how to contribute to SandboxStart.
 
-## 📝 About This Documentation
+## About This Documentation
 
 This wiki is the official documentation for SandboxStart. If you find errors or have suggestions for improvements, please [open an issue](https://github.com/KnifMelti/SandboxStart/issues).
 
