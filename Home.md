@@ -1,6 +1,9 @@
 # SandboxStart Wiki
 
-Welcome to the SandboxStart documentation! This wiki provides comprehensive information about installing, configuring, and using SandboxStart.
+Welcome to the SandboxStart documentation!<br>
+This wiki provides comprehensive (too comprehensive...) information about installing, configuring, and using SandboxStart.
+
+An ongoing effort to slim it down has now begun (AI is really good at filling out details)...
 
 ## Quick Navigation
 
