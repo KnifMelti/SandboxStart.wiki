@@ -122,10 +122,13 @@ Yes, edit `wsb\sandboxtest-config.ini` under the `[Extensions]` section:
 py=Std-Python
 ahk=Std-AHK
 au3=Std-AU3
-lua=MyLuaList  # Add custom mappings
+lua=Std-Lua     # Add custom mappings
+tcl=MyTclTools  # Custom extensions appear in file dialog
 ```
 
-When you select a file with a matching extension, the corresponding package list auto-selects.
+**Benefits:**
+- When you select a file with a matching extension, the corresponding package list auto-selects
+- Custom extensions automatically appear in the file dialog filter (before ahk, au3, py, js)
 
 ### How do I uninstall?
 
